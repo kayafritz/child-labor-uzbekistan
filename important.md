@@ -31,6 +31,7 @@ It brings together my historical writing, primary and secondary source notes, an
 - **[Read the Full Monograph](monograph.md)** — The complete research article
 - **[Sources & Bibliography](bibliography.md)** — Primary and secondary references
 - **[Self-Directed Reading List](reading-list.md)** — Comparative and world literature
+- **[Timeline of Four Periods](timeline.md)** — Key historical shifts
 
 ---
 
